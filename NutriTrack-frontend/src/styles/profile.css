@@ -1,0 +1,149 @@
+/* ===========================
+   Profile Page
+=========================== */
+
+.profile-container {
+  min-height: calc(100vh - 70px);
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 35px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.profile-card,
+.profile-result {
+  width: 360px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+  transition: .3s;
+}
+
+.profile-card:hover,
+.profile-result:hover {
+  transform: translateY(-6px);
+}
+
+.profile-card h2,
+.profile-result h2 {
+  margin-bottom: 22px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+.profile-card input,
+.profile-card select {
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #d8d8d8;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: .3s;
+}
+
+.profile-card input:focus,
+.profile-card select:focus {
+  outline: none;
+  border-color: #27ae60;
+  box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.15);
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.profile-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #27ae60;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.profile-card button:hover {
+  background: #1f8b4d;
+  transform: translateY(-2px);
+}
+
+.reset-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #e74c3c;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.reset-btn:hover {
+  background: #c0392b;
+}
+
+/* ===========================
+   Result Box
+=========================== */
+
+.result-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.result-box p {
+  background: #f8f9fa;
+  padding: 15px;
+  border-left: 5px solid #27ae60;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+.result-box strong {
+  color: #2c3e50;
+}
+
+.placeholder {
+  text-align: center;
+  color: #888;
+  padding: 30px 0;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 900px) {
+  .profile-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .profile-card,
+  .profile-result {
+    width: 100%;
+    max-width: 420px;
+  }
+}
